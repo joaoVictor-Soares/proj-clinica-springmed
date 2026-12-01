@@ -1,10 +1,10 @@
+
 // src/screens/Perfil/PerfilScreen.js
 // "Meu perfil" (médico) e "Atualização Cadastral" (paciente) do Figma. Recepção vê os dados da própria conta.
 // Edita nome, CPF, nascimento e telefone no cadastro mockado. E-mail e senha não são editados aqui.
 import React, { useCallback, useState } from 'react';
 import { View, Text, ScrollView, StyleSheet, Alert } from 'react-native';
 import { useFocusEffect } from '@react-navigation/native';
-import Cabecalho from '../../components/Cabecalho';
 import CampoFormulario from '../../components/CampoFormulario';
 import { BotaoPrimario, BotaoSecundario, BotaoPerigo } from '../../components/Botoes';
 import { medicosRepository, pacientesRepository } from '../../services/mocks/repositories/cadastros';
@@ -74,7 +74,6 @@ export default function PerfilScreen({ navigation, onSair, onBloquear }) {
 
   return (
     <View style={estilos.container}>
-      <Cabecalho nome={usuario.nome} avatarUri={registro?.fotoUri} />
       <ScrollView contentContainerStyle={estilos.corpo} keyboardShouldPersistTaps="handled">
         <Text style={estilos.titulo}>{ehPaciente ? 'Atualização Cadastral' : 'Meu perfil'}</Text>
 
