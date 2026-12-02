@@ -1,3 +1,4 @@
+
 // src/screens/Principal/TelaPrincipal.js
 // Tela principal com a barra de abas inferior do Figma. Substitui o menu inicial.
 // As abas mudam conforme o perfil. Cada aba mostra uma tela existente (ou a tela do Figma).
@@ -83,7 +84,7 @@ export default function TelaPrincipal({ navigation }) {
   };
 
   return (
-    <SafeAreaView style={estilos.container} edges={['top', 'left', 'right']}>
+    <SafeAreaView style={estilos.container} edges={['top', 'left', 'right', 'bottom']}>
       <Cabecalho
         titulo={mostraNome ? undefined : aba?.rotulo}
         nome={mostraNome ? usuario.nome : undefined}
