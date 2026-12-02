@@ -3,7 +3,6 @@
 // A distância só é calculada quando o usuário pede a localização (guia 5.7).
 import React, { useEffect, useState } from 'react';
 import { View, Text, ScrollView, TouchableOpacity, StyleSheet, Alert, Linking } from 'react-native';
-import Cabecalho from '../../components/Cabecalho';
 import { BotaoSecundario } from '../../components/Botoes';
 import { clinicasRepository, especialidadesRepository } from '../../services/mocks/repositories/cadastros';
 import { obterPosicao, distanciaKm, urlRota } from '../../services/localizacao';
@@ -49,7 +48,6 @@ export default function AgendarInicioScreen({ navigation }) {
 
   return (
     <View style={estilos.container}>
-      <Cabecalho nome={usuario?.nome} titulo={usuario?.nome} />
       <ScrollView contentContainerStyle={estilos.corpo}>
         <Text style={estilos.titulo}>Agendar consultas</Text>
 
