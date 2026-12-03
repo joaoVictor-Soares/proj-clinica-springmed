@@ -1,0 +1,413 @@
+commit 94ab26a224c0f085b14e5891cac8a35784f38e4d
+Author: joaoVictor-Soares <jvtrgmlcmsoares@gmail.com>
+Date:   Thu Dec 3 20:37:28 2026 -0300
+
+    feat: integracao com o banco de dados
+
+commit 0c457f5d01ef0770b323f8a976986e8318ba8f16
+Merge: c06a933 f649170
+Author: joaoVictor-Soares <jvtrgmlcmsoares@gmail.com>
+Date:   Wed Dec 2 19:23:47 2026 -0300
+
+    feat: mudancas
+
+commit f64917032321e5dbddc34acf94fcd6a523006443
+Merge: d0856ff 8745bc0
+Author: João Victor da Silva Neves Soares <jvtrgmlcmsoares@gmail.com>
+Date:   Wed Dec 2 15:28:02 2026 -0300
+
+    Merge pull request #15 from joaoVictor-Soares/fix/correcao-layout-perfis
+    
+    fix: ajuste dos erros
+
+commit 8745bc0ab001ed377310685c1ff45e9ad0237aae
+Author: alice <alice.prados07@gmail.com>
+Date:   Tue Dec 1 20:45:35 2026 -0300
+
+    fix: ajuste dos erros
+
+commit d0856ff2d1eae155ffc527bc458838bf17173fa6
+Merge: ade394a fc55198
+Author: João Victor da Silva Neves Soares <jvtrgmlcmsoares@gmail.com>
+Date:   Tue Dec 1 18:48:32 2026 -0300
+
+    Merge pull request #14 from joaoVictor-Soares/fix/correcao-layout-perfis
+    
+    fix: corrige duplicacao de cabecalho e sobreposicao da barra inferior
+
+commit fc5519801991e97ed3768830068f44806d105b66
+Author: alice <alice.prados07@gmail.com>
+Date:   Tue Dec 1 16:16:27 2026 -0300
+
+    fix: corrige duplicacao de cabecalho e sobreposicao da barra inferior
+
+commit c06a933034429433b8e0d4328007bc1f017c9938
+Author: joaoVictor-Soares <jvtrgmlcmsoares@gmail.com>
+Date:   Mon Nov 30 19:41:18 2026 -0300
+
+    fix: remocao de arquivos mortos
+
+commit ade394a9414be704112ab38839c781b42ab3a545
+Merge: af9821e 1044392
+Author: João Victor da Silva Neves Soares <jvtrgmlcmsoares@gmail.com>
+Date:   Mon Nov 30 19:38:36 2026 -0300
+
+    Merge pull request #13 from joaoVictor-Soares/springmed/final
+    
+    feat: estilizacao da aplicacao final springmed
+
+commit 104439280f1f0b6aa837dc8158257f2cb49aa888
+Author: joaoVictor-Soares <jvtrgmlcmsoares@gmail.com>
+Date:   Mon Nov 30 19:30:44 2026 -0300
+
+    feat: estilizacao da aplicacao final springmed
+
+commit af9821e9e1a3f11351ef17110cea8782774925ce
+Merge: 32ac886 b833ef1
+Author: João Victor da Silva Neves Soares <jvtrgmlcmsoares@gmail.com>
+Date:   Wed Nov 25 16:13:56 2026 -0300
+
+    Merge pull request #12 from joaoVictor-Soares/feature/pacientes-e-correcoes
+    
+    Corrige cadastro de medicos e adiciona modulo de pacientes
+
+commit b833ef1a912099956542c2b9185dfc3a11b4e782
+Author: Claude <noreply@anthropic.com>
+Date:   Wed Nov 25 16:04:05 2026 -0300
+
+    Corrige cadastro de medicos e adiciona modulo de pacientes
+    
+    Correcoes nos medicos:
+    - Declara findAllByAtivoTrue no MedicoRepository
+    - Usa org.springframework.data.domain.Pageable no MedicoController
+    - Corrige atribuicao do uf em Endereco.atualizarInformacoes
+    - Define ativo = true no construtor de Medico
+    - Corrige regex do CRM para \d{4,6}
+    - Adiciona @Valid no cadastro, no endereco e na atualizacao
+    - Adiciona endpoint DELETE /medicos/{id} (exclusao logica)
+    
+    Modulo de pacientes:
+    - Entidade Paciente, PacienteRepository e DTOs de cadastro, listagem e atualizacao
+    - PacienteController com cadastro, listagem paginada, atualizacao e exclusao logica
+    - Migrations V4 (create), V5 (telefone) e V6 (ativo)
+    
+    Co-Authored-By: Claude Haiku 5.5 <noreply@anthropic.com>
+    Claude-Session: https://claude.ai/code/session_017ZRRJ4ZFjY9oJxq4gLGkpi
+
+commit 32ac8865af8044353226edf87f318de659e6562d
+Merge: 399c2d3 ea1b8d6
+Author: João Victor da Silva Neves Soares <jvtrgmlcmsoares@gmail.com>
+Date:   Wed Nov 25 16:00:36 2026 -0300
+
+    Merge pull request #11 from joaoVictor-Soares/back/api
+    
+    Back/api
+
+commit ea1b8d6d2c74bd47d2c8fa02eb4f256b67ef6fc4
+Author: joaoVictor-Soares <jvtrgmlcmsoares@gmail.com>
+Date:   Wed Nov 25 15:48:04 2026 -0300
+
+    feat: backend medico
+
+commit 8b8bbdc5f196fe304f76ad715e50f1dec3dfc21e
+Author: joaoVictor-Soares <jvtrgmlcmsoares@gmail.com>
+Date:   Thu Oct 29 22:51:52 2026 -0300
+
+    feat: inicio de cadastro medico/paciente
+
+commit 399c2d32457f040112d6d3a68d1539565f7bb759
+Author: João Victor da Silva Neves Soares <jvtrgmlcmsoares@gmail.com>
+Date:   Thu Oct 29 21:49:40 2026 -0300
+
+    Remove 'go drink' from README
+
+commit 87d1966e7d4273fdfe0ddd950352831b3eb72573
+Merge: 4ff7a90 6b1d18b
+Author: João Victor da Silva Neves Soares <jvtrgmlcmsoares@gmail.com>
+Date:   Thu Oct 29 21:48:43 2026 -0300
+
+    Merge pull request #10 from joaoVictor-Soares/back/api
+    
+    feat: criacao da estrutura do projeto maven
+
+commit 6b1d18bf735a203ed88034a63a63fef60ab6e01e
+Author: joaoVictor-Soares <jvtrgmlcmsoares@gmail.com>
+Date:   Thu Oct 29 21:47:34 2026 -0300
+
+    feat: criacao da estrutura do projeto maven
+
+commit 4ff7a90a0bfce594760343e5f7ece46618a85a9e
+Author: joaoVictor-Soares <jvtrgmlcmsoares@gmail.com>
+Date:   Thu Oct 29 21:43:27 2026 -0300
+
+    feat: ajustes de notificacao e agendamento
+
+commit d7b23d04849f600230b4db31d4a7f5a1c3516d30
+Merge: ac5ce85 063ae38
+Author: João Victor da Silva Neves Soares <jvtrgmlcmsoares@gmail.com>
+Date:   Thu Oct 1 22:30:10 2026 -0300
+
+    Merge pull request #9 from joaoVictor-Soares/feat/consultas
+    
+    feat: foi feito a listagem de consultas
+
+commit 063ae38949270c57ca37f94fb604ffa5527cb5fa
+Author: ALICE PRADO E SILVA <alice.prado5@senaisp.edu.br>
+Date:   Thu Oct 1 22:29:22 2026 -0300
+
+    fix: mudança na consulta
+
+commit ac5ce85a36a1c0824f30c9393c22118b039ef0d2
+Merge: c3a9871 fd241d0
+Author: JOÃO VICTOR DA SILVA NEVES SOARES <joao.soares81@senaisp.edu.br>
+Date:   Thu Oct 1 22:24:24 2026 -0300
+
+    merge
+
+commit 2f52b132da25119da4b1303170c60c60d8d3505c
+Author: ALICE PRADO E SILVA <alice.prado5@senaisp.edu.br>
+Date:   Thu Oct 1 22:21:54 2026 -0300
+
+    feat: foi feito a listagem de consultas
+
+commit c3a98719d256b78fd9627c86371a446dfa51512e
+Author: JOÃO VICTOR DA SILVA NEVES SOARES <joao.soares81@senaisp.edu.br>
+Date:   Thu Oct 1 21:33:34 2026 -0300
+
+    feat: foto de cadastro medico e paciente
+
+commit fd241d0c772e2145a9591c7ca5a8fa0f97866383
+Merge: 91efe3e f198fd9
+Author: João Victor da Silva Neves Soares <jvtrgmlcmsoares@gmail.com>
+Date:   Thu Oct 1 21:32:14 2026 -0300
+
+    Merge pull request #8 from joaoVictor-Soares/feat/biometria
+    
+    feat: foi feito a biometria
+
+commit f198fd9677c1c37211a0d1336b6bff7f3cbcdfa4
+Author: ALICE PRADO E SILVA <alice.prado5@senaisp.edu.br>
+Date:   Thu Oct 1 21:30:08 2026 -0300
+
+    feat: foi feito a biometria
+
+commit 91efe3e62e8649e3e0ca3c0df0704a7c55a3d26a
+Merge: 3ed2bb1 243e959
+Author: João Victor da Silva Neves Soares <jvtrgmlcmsoares@gmail.com>
+Date:   Thu Oct 1 18:47:40 2026 -0300
+
+    Merge pull request #7 from joaoVictor-Soares/feat/viacep
+    
+    feat: implementação do viacep em pacientes
+
+commit 3ed2bb13bfa1e6dd94740560e2cb4f2a037665a6
+Merge: 00ff0a7 a5a5526
+Author: João Victor da Silva Neves Soares <jvtrgmlcmsoares@gmail.com>
+Date:   Thu Oct 1 18:46:48 2026 -0300
+
+    Merge pull request #6 from joaoVictor-Soares/feat/api
+    
+    feat: adequação para api de login
+
+commit 243e959be2a4d79572b32d45ef71c8f1ba8c0ef5
+Author: joaoVictor-Soares <jvtrgmlcmsoares@gmail.com>
+Date:   Thu Oct 1 14:53:22 2026 -0300
+
+    feat: implementação do viacep em pacientes
+
+commit a5a5526b3824d137330dd6844e291454f8dd5c81
+Author: joaoVictor-Soares <jvtrgmlcmsoares@gmail.com>
+Date:   Thu Oct 1 14:45:12 2026 -0300
+
+    feat: adequação para api de login
+
+commit 00ff0a76dc83e37380e0f7c3c54cb2a4e1a13064
+Merge: 7a61062 d37b487
+Author: João Victor da Silva Neves Soares <jvtrgmlcmsoares@gmail.com>
+Date:   Wed Sep 16 22:42:27 2026 -0300
+
+    Merge pull request #5 from joaoVictor-Soares/feat/login
+    
+    feat: criação da logica de login
+
+commit d37b48797095b7d0f815011949ebc167bf348348
+Merge: 315ba82 7a61062
+Author: Alice Prado <alice.prados07@gmail.com>
+Date:   Thu Sep 10 21:06:42 2026 -0300
+
+    Merge branch 'main' into feat/login
+
+commit 315ba827de99ad7ba8516ec1d6e98150d957f66e
+Author: joaoVictor-Soares <jvtrgmlcmsoares@gmail.com>
+Date:   Thu Sep 10 20:45:04 2026 -0300
+
+    feat: criação da logica de login
+
+commit 7a61062b4e1fe88ba003d0ae9342d49fb5f4da15
+Merge: 766dbdf f946d98
+Author: João Victor da Silva Neves Soares <jvtrgmlcmsoares@gmail.com>
+Date:   Thu Sep 3 22:35:33 2026 -0300
+
+    Merge pull request #4 from joaoVictor-Soares/fix/listagem-medico
+    
+    Fix/listagem medico
+
+commit f946d98d148d0308e333af992dc073636eee6b49
+Author: Alice <alice.prados07@gmail.com>
+Date:   Thu Sep 3 22:33:55 2026 -0300
+
+    Docs Decisão Arquitetural 02
+
+commit f83ea9898f83fb5fc183d4aa93abb76a37a38c54
+Author: Alice <alice.prados07@gmail.com>
+Date:   Thu Sep 3 22:32:47 2026 -0300
+
+    Docs Decisão Arquitetural
+
+commit 3cf49908f6a235c0fd6ea01d153f181dd6df03d0
+Author: Alice <alice.prados07@gmail.com>
+Date:   Thu Sep 3 19:29:18 2026 -0300
+
+    feat: Foi feito o botão e a função de delete do médico
+
+commit 766dbdfcf9f6494f226b6318b1ab9ba9080c543a
+Merge: 3e65ae6 7280646
+Author: João Victor da Silva Neves Soares <jvtrgmlcmsoares@gmail.com>
+Date:   Thu Sep 3 18:52:35 2026 -0300
+
+    Merge pull request #3 from joaoVictor-Soares/fix/listagem-medico
+    
+    feat: Ajuste do médico.js
+
+commit 72806462410609f36d65dbce475f337b2af652d9
+Author: Alice <alice.prados07@gmail.com>
+Date:   Thu Sep 3 18:47:22 2026 -0300
+
+    feat: Ajuste do médico.js
+
+commit 3e65ae6d8b0bc03c0312f5a1f6eb2719ffd15ddc
+Author: joaoVictor-Soares <jvtrgmlcmsoares@gmail.com>
+Date:   Thu Sep 3 14:35:59 2026 -0300
+
+    feat: criacao da estrutura de edicao da classe paciente
+
+commit 83393dc2bb7bea745e8a11a0fcb1f950006e7fae
+Merge: b7b7bbe 4781004
+Author: João Victor da Silva Neves Soares <jvtrgmlcmsoares@gmail.com>
+Date:   Thu Aug 20 22:54:04 2026 -0300
+
+    Merge pull request #2 from joaoVictor-Soares/feat/crud-paciente
+    
+    feat: listagem de pacientes via api
+
+commit 4781004230836e1568894ef606f019ea010f53f4
+Author: JOÃO VICTOR DA SILVA NEVES SOARES <joao.soares81@senaisp.edu.br>
+Date:   Thu Aug 20 22:24:42 2026 -0300
+
+    feat: listagem de pacientes via api
+
+commit b7b7bbe43c026cddb49abfa1a5725f023fdc39d6
+Merge: 553d38b 7cbb2b8
+Author: João Victor da Silva Neves Soares <jvtrgmlcmsoares@gmail.com>
+Date:   Thu Aug 20 22:01:12 2026 -0300
+
+    Merge pull request #1 from joaoVictor-Soares/fix/listagem-medico
+    
+    feat: adição de arquivo teste
+
+commit 7cbb2b8addb658640277060db1599e2f9f4d164b
+Author: Alice <alice.prados07@gmail.com>
+Date:   Thu Aug 20 21:56:33 2026 -0300
+
+    feat: adição de arquivo teste
+
+commit 553d38b44dc8fd3318a2001c60bf90b7f555c673
+Author: JOÃO VICTOR DA SILVA NEVES SOARES <joao.soares81@senaisp.edu.br>
+Date:   Mon Aug 17 19:38:33 2026 -0300
+
+    feat: nova pasta de projeto base
+
+commit c42e641e1f80049088bc0b08571b0cf3fd015343
+Author: João Victor da Silva Neves Soares <jvtrgmlcmsoares@gmail.com>
+Date:   Thu Aug 13 20:51:04 2026 -0300
+
+    docs: alteração do nome da equipe
+
+commit b84d9d7aa1970ec04458e90569ea2c9615a33dc7
+Author: João Victor da Silva Neves Soares <jvtrgmlcmsoares@gmail.com>
+Date:   Thu Aug 6 22:44:01 2026 -0300
+
+    fix: correção na tabela de funcionalidade
+
+commit cee54ad99c0f5bb62bb24b9258bf05807c5658da
+Merge: dab8df1 f46c409
+Author: Alice <alice.prados07@gmail.com>
+Date:   Thu Aug 6 22:37:06 2026 -0300
+
+    Merge branch 'main' of https://github.com/joaoVictor-Soares/proj-clinica-springmed
+
+commit dab8df1f75317f15d5ccba1d8d6ccf5937705578
+Author: Alice <alice.prados07@gmail.com>
+Date:   Thu Aug 6 22:36:59 2026 -0300
+
+    pagina de pacientes
+
+commit f46c409c056e5913fa14dc7246b187790ff04252
+Author: JOÃO VICTOR DA SILVA NEVES SOARES <joao.soares81@senaisp.edu.br>
+Date:   Thu Aug 6 22:27:18 2026 -0300
+
+    feat: criação do prototipo das telas: mudar senha do cliente, agendar consulta parte 1, tela de splash
+
+commit b544105ed65bf95b21848a7bcd4c386f43cff0e3
+Author: JOÃO VICTOR DA SILVA NEVES SOARES <joao.soares81@senaisp.edu.br>
+Date:   Thu Aug 6 22:25:12 2026 -0300
+
+    fix: mudança de nome para controle
+
+commit 5ab15abf9aca4d498ef5d86246e76434eac2e3ae
+Author: Alice <alice.prados07@gmail.com>
+Date:   Thu Aug 6 22:23:01 2026 -0300
+
+    criação do layout meu perfil do médico e o mudar senha do médico
+
+commit a9d2b19df963c27b42a2285ca5eb04c0f7464e26
+Author: JOÃO VICTOR DA SILVA NEVES SOARES <joao.soares81@senaisp.edu.br>
+Date:   Thu Aug 6 22:06:21 2026 -0300
+
+    fix: algumas mudanças na tabela de funcionalidade e sequência das telas no README
+
+commit 31730a671972ec0aeea421846ec7500038ce9a1b
+Author: JOÃO VICTOR DA SILVA NEVES SOARES <joao.soares81@senaisp.edu.br>
+Date:   Thu Aug 6 21:58:17 2026 -0300
+
+    feat: criação do prototipo da tela Meu Perfil do cliente
+
+commit bf7cc6116d1dc6f90f041b21d9f4e17e623d5162
+Author: Alice <alice.prados07@gmail.com>
+Date:   Thu Aug 6 21:37:46 2026 -0300
+
+    figma das paginas de cadastro de médico e cliente
+
+commit 4072c230503ad8e0a948cdaa4fa5d6a46b8c214a
+Author: JOÃO VICTOR DA SILVA NEVES SOARES <joao.soares81@senaisp.edu.br>
+Date:   Thu Aug 6 20:53:17 2026 -0300
+
+    fix: criação do protótipo da tela de login
+
+commit c6ea003fabc90de2351463c50fc9cf8a5542ebce
+Author: JOÃO VICTOR DA SILVA NEVES SOARES <joao.soares81@senaisp.edu.br>
+Date:   Thu Aug 6 19:53:15 2026 -0300
+
+    fix: adição real da pasta front
+
+commit 2e658384afd69a31ddca7963d3cb3d1087da941f
+Author: JOÃO VICTOR DA SILVA NEVES SOARES <joao.soares81@senaisp.edu.br>
+Date:   Thu Aug 6 19:49:22 2026 -0300
+
+    front e reamde
+
+commit 7b570c975431a1aee748cfece5fb0d75dcb19c3a
+Author: JOÃO VICTOR DA SILVA NEVES SOARES <joao.soares81@senaisp.edu.br>
+Date:   Thu Aug 6 19:40:30 2026 -0300
+
+    criação da estrutura de pastas
