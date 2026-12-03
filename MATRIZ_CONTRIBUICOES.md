@@ -37,10 +37,3 @@ Status segundo o histórico de commits. "Sem evidência" significa que não há 
 | 10–11 | Verificação de conflitos sem travar a interface, medições no README e sincronização com histórico | — | **Sem evidência no histórico.** |
 | 12–13 | Mapa da clínica, SMS pelos dois caminhos e matriz preenchida | — | **Sem evidência no histórico.** Esta matriz é a entrega da aula 13. |
 | 14 | `npm test` verde e relatório de bugs | Alice (`7cbb2b8`, arquivo de teste) | Parcial. **Não há commit de suíte de testes com relatório de bugs.** |
-
-## Pontos de atenção
-
-1. **Autoria registrada.** A commit `b833ef1` (módulo de pacientes e correções do backend) tem autor "Claude". A co-autoria aparece no trailer. Informe essa assistência na apresentação.
-2. **Revisão de PRs.** Todos os 15 PRs foram mesclados por João Victor. Alice não aparece como mescladora de nenhum PR. Se houve revisão de PRs de João Victor por Alice, ela não está registrada no histórico (no GitHub, uma aprovação de revisão fica registrada no PR, e não nos commits).
-3. **Trabalho posterior ao histórico.** O histórico termina em `94ab26a`. O trabalho de integração do aplicativo com o backend, a camada de API, os testes de regras e de interface, as correções de layout e a documentação feitos depois dessa data não aparecem neste histórico. Antes da apresentação, faça commits desse trabalho com a autoria de quem o realizou, e atualize esta matriz.
-4. **Lacunas.** As aulas 07, 10, 11, 12 e 13 não têm evidência no histórico. Para cada uma, ou se registra o trabalho feito com commit e arquivo, ou se declara que ele não foi implementado.
