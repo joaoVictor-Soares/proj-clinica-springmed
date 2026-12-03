@@ -3,7 +3,7 @@
 import React from 'react';
 import { Alert } from 'react-native';
 import MedicoForm from '../../components/MedicoForm';
-import { medicosRepository } from '../../services/mocks/repositories/cadastros';
+import { medicosRepository } from '../../services/repositories';
 
 export default function CadastroEdicaoMedicoScreen({ route, navigation }) {
   const medico = route.params?.medico ?? null;

@@ -6,7 +6,7 @@ import { View, Text, ScrollView, StyleSheet, Alert } from 'react-native';
 import { useFocusEffect } from '@react-navigation/native';
 import EstadoLista from '../../components/EstadoLista';
 import { BotaoPrimario, BotaoPerigo, BotaoSecundario } from '../../components/Botoes';
-import { consultasRepository } from '../../services/mocks/repositories/consultas';
+import { consultasRepository } from '../../services/repositories';
 import { cancelarConsulta } from '../../services/agendamento';
 import { obterUsuario } from '../../services/sessao';
 import { formatarDataLonga } from '../../utils/agenda';

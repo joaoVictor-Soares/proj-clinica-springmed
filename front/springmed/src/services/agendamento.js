@@ -1,7 +1,7 @@
 // src/services/agendamento.js
 // Orquestra agendar, remarcar e cancelar: primeiro o registro, depois o lembrete.
 // Centralizado aqui para que nenhuma tela esqueça o passo do lembrete (ou o desfaça na ordem errada).
-import { consultasRepository } from './mocks/repositories/consultas';
+import { consultasRepository } from './repositories';
 import { agendarLembreteDetalhado, cancelarLembrete } from './lembretes';
 
 const doisDigitos = (n) => String(n).padStart(2, '0');

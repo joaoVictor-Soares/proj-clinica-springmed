@@ -1,4 +1,3 @@
-
 // src/screens/Principal/TelaPrincipal.js
 // Tela principal com a barra de abas inferior do Figma. Substitui o menu inicial.
 // As abas mudam conforme o perfil. Cada aba mostra uma tela existente (ou a tela do Figma).
@@ -9,6 +8,7 @@ import Cabecalho from '../../components/Cabecalho';
 import BarraAbas from '../../components/BarraAbas';
 import { BotaoSecundario } from '../../components/Botoes';
 import { obterUsuario } from '../../services/sessao';
+import { medicosRepository, pacientesRepository } from '../../services/repositories';
 import PerfilScreen from '../Perfil/PerfilScreen';
 import AgendarInicioScreen from '../AgendarInicio/AgendarInicioScreen';
 import Consulta from '../Consulta/Consulta';
@@ -41,11 +41,17 @@ const ABAS_POR_PERFIL = {
 export default function TelaPrincipal({ navigation }) {
   const [usuario, setUsuario] = useState(null);
   const [chaveAtiva, setChaveAtiva] = useState(null);
+  const [fotoUri, setFotoUri] = useState(null);
 
   useEffect(() => {
-    obterUsuario().then((u) => {
+    obterUsuario().then(async (u) => {
       setUsuario(u);
       setChaveAtiva(ABAS_POR_PERFIL[u?.perfil]?.[0]?.chave ?? null);
+      // Foto cadastrada do médico ou do paciente (recepção não tem registro com foto).
+      let registro = null;
+      if (u?.perfil === 'medico' && u.medicoId) registro = await medicosRepository.buscarPorId(u.medicoId);
+      if (u?.perfil === 'paciente' && u.pacienteId) registro = await pacientesRepository.buscarPorId(u.pacienteId);
+      setFotoUri(registro?.fotoUri ?? null);
     });
   }, []);
 
@@ -88,7 +94,7 @@ export default function TelaPrincipal({ navigation }) {
       <Cabecalho
         titulo={mostraNome ? undefined : aba?.rotulo}
         nome={mostraNome ? usuario.nome : undefined}
-        avatarUri={undefined}
+        avatarUri={fotoUri ?? undefined}
       />
       {ehEquipe && (
         <View style={estilos.acoesEquipe}>

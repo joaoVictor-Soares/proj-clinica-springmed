@@ -9,7 +9,7 @@ import CampoFormulario from '../../components/CampoFormulario';
 import FotoPerfil from '../../components/FotoPerfil';
 import { BotaoPrimario } from '../../components/Botoes';
 import { useBuscaCep } from '../../hooks/useBuscaCep';
-import { especialidadesRepository } from '../../services/mocks/repositories/cadastros';
+import { especialidadesRepository } from '../../services/repositories';
 import { validarFormularioCadastroConta } from '../../utils/validacao';
 import { mascaraCpf, mascaraTelefone, mascaraCep, mascaraData } from '../../utils/mascaras';
 import { Picker } from '@react-native-picker/picker';

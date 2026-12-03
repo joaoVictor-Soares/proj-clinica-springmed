@@ -45,8 +45,7 @@
         {
           "locationWhenInUsePermission": "Permitir que o app use sua localização para mostrar a distância até a clínica e abrir a rota."
         }
-      ],
-      "expo-font"
+      ]
     ]
   }
 }

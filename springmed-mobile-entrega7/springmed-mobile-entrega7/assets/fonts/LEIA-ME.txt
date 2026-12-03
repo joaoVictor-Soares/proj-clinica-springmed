@@ -1,6 +1,0 @@
-# Fonte do design
-
-Coloque aqui o arquivo Jua-Regular.ttf (baixe em https://fonts.google.com/specimen/Jua).
-
-Enquanto ele não estiver aqui, o app usa a fonte padrão do sistema.
-Para ativar a Jua, veja as instruções em src/theme/fontes.js.

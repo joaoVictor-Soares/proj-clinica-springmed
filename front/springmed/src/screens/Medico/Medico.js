@@ -6,8 +6,8 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import EstadoLista from '../../components/EstadoLista';
 import { BotaoPrimario, BotaoSecundario, BotaoPerigo } from '../../components/Botoes';
 import { useLista } from '../../hooks/useLista';
-import { medicosRepository } from '../../services/mocks/repositories/cadastros';
-import { excluirMedico } from '../../services/mocks/repositories/exclusoes';
+import { medicosRepository } from '../../services/repositories';
+import { excluirMedico } from '../../services/repositories';
 import { agruparMedicos, enderecoDe } from '../../utils/agrupamento';
 import { cores, espacamento, raio } from '../../theme';
 

@@ -5,7 +5,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import { View, Text, TouchableOpacity, Image, StyleSheet, ActivityIndicator } from 'react-native';
 import { biometriaDisponivel, autenticarComBiometria } from '../../services/biometria';
 import { obterToken, obterUsuario, limparSessao } from '../../services/sessao';
-import { autenticacaoRepository } from '../../services/mocks/repositories/autenticacao';
+import { autenticacaoRepository } from '../../services/repositories';
 import { entrarNoApp } from '../../services/navegacao';
 import { cores, espacamento, raio } from '../../theme';
 
@@ -112,7 +112,7 @@ export default function LoginBiometrico({ navigation }) {
   return (
     <View style={estilos.container}>
       <View style={estilos.cabecalho}>
-        <Image source={require('../../../assets/logo.png')} style={estilos.logo} resizeMode="contain" accessibilityLabel="springmed" />
+        <Image source={require('../../../assets/logo-login.png')} style={estilos.logo} resizeMode="contain" accessibilityLabel="springmed" />
       </View>
 
       <View style={estilos.corpo}>
@@ -165,7 +165,7 @@ const estilos = StyleSheet.create({
     paddingHorizontal: espacamento.grande,
     alignItems: 'center',
   },
-  logo: { width: 200, height: 70 },
+  logo: { width: 180, height: 134 },
   corpo: { flex: 1, padding: espacamento.grande, justifyContent: 'center' },
   titulo: { fontSize: 24, fontWeight: 'bold', color: cores.texto, textAlign: 'center', marginBottom: espacamento.medio },
   saudacao: { fontSize: 16, color: cores.textoSecundario, textAlign: 'center', marginBottom: espacamento.grande },

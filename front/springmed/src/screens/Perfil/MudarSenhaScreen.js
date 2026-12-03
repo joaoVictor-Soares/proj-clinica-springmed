@@ -5,7 +5,7 @@ import { View, Text, ScrollView, StyleSheet, Alert } from 'react-native';
 import Cabecalho from '../../components/Cabecalho';
 import CampoFormulario from '../../components/CampoFormulario';
 import { BotaoPrimario } from '../../components/Botoes';
-import { autenticacaoRepository } from '../../services/mocks/repositories/autenticacao';
+import { autenticacaoRepository } from '../../services/repositories';
 import { obterUsuario } from '../../services/sessao';
 import { MINIMO_SENHA } from '../../utils/validacao';
 import { cores, espacamento } from '../../theme';

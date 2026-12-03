@@ -3,7 +3,7 @@
 import React from 'react';
 import { Alert } from 'react-native';
 import PacienteForm from '../../components/PacienteForm';
-import { pacientesRepository } from '../../services/mocks/repositories/cadastros';
+import { pacientesRepository } from '../../services/repositories';
 
 export default function CadastroEdicaoPacienteScreen({ route, navigation }) {
   const paciente = route.params?.paciente ?? null;

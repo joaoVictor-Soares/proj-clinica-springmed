@@ -1,10 +1,25 @@
 # springmed — aplicativo mobile (React Native / Expo)
 
-Aplicativo mobile da clínica springmed. **Roda sem backend**: todos os dados e operações de negócio são
-simulados localmente com dados fictícios. Não há servidor nem endpoint próprio.
+Aplicativo mobile da clínica springmed. Os dados vêm do **backend Spring** (`springmed-backend`), pela camada
+`src/services/repositories`. O app não guarda dados de negócio no aparelho, exceto a **foto de perfil**, que é local.
 
-A única chamada de rede é a consulta de CEP no **ViaCEP** (serviço público e gratuito), usada no cadastro.
-Ver `docs/decisoes/003-servico-de-cep.md`.
+## Integração com o backend
+
+1. Suba o backend no computador (ver `BACKEND.md` no projeto do backend), com `DB_SENHA` definida.
+2. Confirme o IP do computador: `ipconfig` no Windows (IPv4). O app está configurado para **10.110.12.54**
+   em `src/config.js` (`SERVIDOR_IP`). Se o IP mudar, troque apenas esse valor.
+3. O celular e o computador precisam estar na **mesma rede Wi-Fi**.
+4. No Windows, libere a porta **8080** no firewall (entrada), se o celular não conseguir conectar.
+5. Teste no navegador do celular: `http://10.110.12.54:8080/api/clinicas` deve pedir autenticação (erro 401 em JSON).
+
+Se o app mostrar "Não foi possível conectar ao servidor", confira os itens 2 a 4.
+
+**Como a integração funciona:** `src/services/api/cliente.js` faz as chamadas (com o token guardado e tempo limite de
+10 s). `src/services/repositories/index.js` tem os mesmos nomes de funções que as telas usavam antes, mas agora
+chamam a API. Os mocks em `src/services/mocks` continuam existindo, só para os testes de regras.
+
+**Limitações:** a foto de perfil fica só no aparelho (não vai para o servidor). Não há logout no servidor:
+ao sair, só a sessão do aparelho é apagada.
 
 ## Estado do projeto
 
@@ -46,14 +61,17 @@ npx expo install expo-location expo-font
 `expo-location` é usado pela localização da clínica e `expo-font` carrega a fonte do design. Os dois **precisam ser
 instalados** com o comando acima, na versão compatível com o SDK do projeto. Sem eles, o build falha.
 
-### Fonte do design (Jua)
+### Fonte do design (Jua, opcional)
 
 O design usa a fonte **Jua** (Google Fonts, licença livre). Antes de rodar:
 
 1. Baixe a fonte em https://fonts.google.com/specimen/Jua (botão *Download family*).
 2. Copie `Jua-Regular.ttf` para `assets/fonts/`.
+3. Em `src/theme/fontes.js`, descomente o `require` e troque `FONTE_DO_DESIGN_INSTALADA` para `true`.
 
-O arquivo é carregado por um `require` estático em `src/theme/fontes.js`: **sem ele, o build falha**. Esse comportamento é intencional.
+Por padrão, a fonte **não está instalada** e o app usa a fonte padrão do sistema. Para ativar a Jua, veja as instruções
+em `src/theme/fontes.js`: descomente o `require` e troque `FONTE_DO_DESIGN_INSTALADA` para `true`. Enquanto o arquivo
+não existir, o `require` precisa ficar comentado, senão o build falha.
 
 Para os testes automatizados, instale as dependências de teste (ver "Testes").
 

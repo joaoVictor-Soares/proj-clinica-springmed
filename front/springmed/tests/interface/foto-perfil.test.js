@@ -1,6 +1,6 @@
 // Câmera cancelada: o formulário continua funcional e a foto não muda (guia 5.5 e 8.2).
 import React from 'react';
-import { render, fireEvent, waitFor } from '@testing-library/react-native';
+import { fireEvent, render, screen, waitFor } from '@testing-library/react-native';
 import { Alert } from 'react-native';
 import FotoPerfil from '../../src/components/FotoPerfil';
 import * as Camera from '../../src/services/camera';
@@ -15,8 +15,8 @@ describe('Foto de perfil', () => {
     jest.spyOn(Camera, 'capturarFoto').mockResolvedValueOnce({ status: 'cancelada' });
     const alertar = jest.spyOn(Alert, 'alert');
     const aoAlterar = jest.fn();
-    const { getByText } = render(<FotoPerfil uri={null} aoAlterar={aoAlterar} />);
-    fireEvent.press(getByText('Tirar foto'));
+    await render(<FotoPerfil uri={null} aoAlterar={aoAlterar} />);
+    await fireEvent.press(screen.getByText('Tirar foto'));
     await waitFor(() => expect(Camera.capturarFoto).toHaveBeenCalled());
     expect(aoAlterar).not.toHaveBeenCalled();
     expect(alertar).not.toHaveBeenCalled();
@@ -26,8 +26,8 @@ describe('Foto de perfil', () => {
     jest.spyOn(Camera, 'capturarFoto').mockResolvedValueOnce({ status: 'sem_permissao', podeAbrirAjustes: false });
     const alertar = jest.spyOn(Alert, 'alert');
     const aoAlterar = jest.fn();
-    const { getByText } = render(<FotoPerfil uri={null} aoAlterar={aoAlterar} />);
-    fireEvent.press(getByText('Tirar foto'));
+    await render(<FotoPerfil uri={null} aoAlterar={aoAlterar} />);
+    await fireEvent.press(screen.getByText('Tirar foto'));
     await waitFor(() => expect(alertar).toHaveBeenCalledWith('Permissão da câmera', expect.any(String), expect.any(Array)));
     expect(aoAlterar).not.toHaveBeenCalled();
   });

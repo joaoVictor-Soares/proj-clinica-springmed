@@ -7,7 +7,7 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import EstadoLista from '../../components/EstadoLista';
 import { BotaoPrimario } from '../../components/Botoes';
 import { useLista } from '../../hooks/useLista';
-import { consultasRepository } from '../../services/mocks/repositories/consultas';
+import { consultasRepository } from '../../services/repositories';
 import { obterUsuario } from '../../services/sessao';
 import { sincronizarLembretes } from '../../services/lembretes';
 import { agruparConsultas } from '../../utils/agrupamento';
