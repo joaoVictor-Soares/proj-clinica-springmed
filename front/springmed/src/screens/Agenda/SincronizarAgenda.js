@@ -7,7 +7,7 @@ import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { View, Text, StyleSheet, ScrollView, AppState } from 'react-native';
 import EstadoLista from '../../components/EstadoLista';
 import { BotaoPrimario, BotaoSecundario, BotaoPerigo } from '../../components/Botoes';
-import { consultasRepository } from '../../services/mocks/repositories/consultas';
+import { consultasRepository } from '../../services/repositories';
 import { detectarConflitos, chavesDeConflitos } from '../../services/conflitos';
 import { useTarefaPesada } from '../../hooks/useTarefaPesada';
 import { formatarDataLonga } from '../../utils/agenda';

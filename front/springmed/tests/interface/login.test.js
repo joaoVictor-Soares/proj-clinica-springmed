@@ -1,6 +1,8 @@
 // Login: credenciais inválidas e válidas (guia 8.3). Não usa rede nem servidor.
+// Testes de interface usam os repositórios mockados (sem servidor).
+jest.mock('../../src/services/repositories', () => require('../../src/services/mocks/repositories/autenticacao'));
 import React from 'react';
-import { render, fireEvent, waitFor } from '@testing-library/react-native';
+import { fireEvent, render, screen, waitFor } from '@testing-library/react-native';
 import LoginScreen from '../../src/screens/Login/LoginScreen';
 
 jest.mock('expo-secure-store', () => ({
@@ -13,27 +15,27 @@ const navegacao = () => ({ reset: jest.fn(), navigate: jest.fn(), goBack: jest.f
 
 describe('Tela de login', () => {
   test('mostra erro quando e-mail e senha estão vazios', async () => {
-    const { getByTestId, findByTestId } = render(<LoginScreen navigation={navegacao()} />);
-    fireEvent.press(getByTestId('botao-entrar'));
-    expect((await findByTestId('mensagem-erro')).props.children).toBe('Preencha e-mail e senha.');
+    await render(<LoginScreen navigation={navegacao()} />);
+    await fireEvent.press(screen.getByTestId('botao-entrar'));
+    expect((await screen.findByTestId('mensagem-erro')).props.children).toBe('Preencha e-mail e senha.');
   });
 
   test('mostra "E-mail ou senha inválidos" com credenciais erradas e não navega', async () => {
     const nav = navegacao();
-    const { getByTestId, findByText } = render(<LoginScreen navigation={nav} />);
-    fireEvent.changeText(getByTestId('campo-email'), 'medico@exemplo.com');
-    fireEvent.changeText(getByTestId('campo-senha'), 'errada');
-    fireEvent.press(getByTestId('botao-entrar'));
-    await findByText('E-mail ou senha inválidos');
+    await render(<LoginScreen navigation={nav} />);
+    await fireEvent.changeText(screen.getByTestId('campo-email'), 'medico@exemplo.com');
+    await fireEvent.changeText(screen.getByTestId('campo-senha'), 'errada');
+    await fireEvent.press(screen.getByTestId('botao-entrar'));
+    await screen.findByText('E-mail ou senha inválidos');
     expect(nav.reset).not.toHaveBeenCalled();
   });
 
   test('entra com credenciais válidas e leva ao menu', async () => {
     const nav = navegacao();
-    const { getByTestId } = render(<LoginScreen navigation={nav} />);
-    fireEvent.changeText(getByTestId('campo-email'), 'recepcao@exemplo.com');
-    fireEvent.changeText(getByTestId('campo-senha'), 'recepcao123');
-    fireEvent.press(getByTestId('botao-entrar'));
+    await render(<LoginScreen navigation={nav} />);
+    await fireEvent.changeText(screen.getByTestId('campo-email'), 'recepcao@exemplo.com');
+    await fireEvent.changeText(screen.getByTestId('campo-senha'), 'recepcao123');
+    await fireEvent.press(screen.getByTestId('botao-entrar'));
     await waitFor(() => expect(nav.reset).toHaveBeenCalledWith(expect.objectContaining({ index: 0 })));
   });
 });

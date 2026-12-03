@@ -56,7 +56,7 @@ function App() {
     <NavigationContainer ref={navigationRef} onReady={aoPronto}>
       {/* O app sempre abre no LoginBiometrico; ele mesmo encaminha para o Login por senha
           quando não há sessão no aparelho. */}
-      <Stack.Navigator initialRouteName="LoginBiometrico">
+      <Stack.Navigator initialRouteName="Splash">
         <Stack.Screen name="LoginBiometrico" component={LoginBiometrico} options={{ headerShown: false }} />
         <Stack.Screen name="Login" component={LoginScreen} options={{ headerShown: false }} />
         <Stack.Screen name="CriarLogin" component={CriarLoginScreen} options={{ headerShown: false }} />

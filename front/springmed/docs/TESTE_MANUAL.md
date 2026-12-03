@@ -23,7 +23,7 @@ por completo para a nova navegação; a revisão será feita após o seu retorno
    npx expo install expo-location expo-font
    npx expo start
    ```
-   Antes, coloque `Jua-Regular.ttf` em `assets/fonts/` (ver README, seção de fonte).
+   A fonte Jua é opcional: sem ela, o app usa a fonte do sistema (ver README, seção de fonte).
 2. Leia o QR code com o Expo Go, ou pressione `a` (Android) / `i` (iOS).
 3. Para começar do zero, apague os dados do app no aparelho (ou desinstale e reinstale). Assim os dados
    voltam aos valores iniciais de demonstração.

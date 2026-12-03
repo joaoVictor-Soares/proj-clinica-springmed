@@ -6,8 +6,8 @@ import { View, Text, TextInput, TouchableOpacity, ScrollView, StyleSheet, Alert 
 import { Picker } from '@react-native-picker/picker';
 import EstadoLista from '../../components/EstadoLista';
 import { BotaoPrimario, BotaoSecundario } from '../../components/Botoes';
-import { consultasRepository } from '../../services/mocks/repositories/consultas';
-import { medicosRepository, pacientesRepository, especialidadesRepository } from '../../services/mocks/repositories/cadastros';
+import { consultasRepository } from '../../services/repositories';
+import { medicosRepository, pacientesRepository, especialidadesRepository } from '../../services/repositories';
 import { agendarConsulta, remarcarConsulta } from '../../services/agendamento';
 import { obterUsuario } from '../../services/sessao';
 import { ANTECEDENCIA_LEMBRETE_MIN } from '../../config';

@@ -6,7 +6,7 @@ import React, { useCallback, useEffect, useRef, useState } from 'react';
 import {
   View, Text, StyleSheet, TouchableOpacity, ScrollView, ActivityIndicator, Animated, Easing, Platform,
 } from 'react-native';
-import { consultasRepository } from '../../services/mocks/repositories/consultas';
+import { consultasRepository } from '../../services/repositories';
 import {
   detectarConflitos, detectarConflitosIngenuo, detectarConflitosRapido, mesmosConflitos,
 } from '../../services/conflitos';

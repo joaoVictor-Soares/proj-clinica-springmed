@@ -9,7 +9,7 @@ import FotoPerfil from './FotoPerfil';
 import { BotaoPrimario, BotaoSecundario } from './Botoes';
 import EstadoLista from './EstadoLista';
 import { useBuscaCep } from '../hooks/useBuscaCep';
-import { especialidadesRepository } from '../services/mocks/repositories/cadastros';
+import { especialidadesRepository } from '../services/repositories';
 import { validarFormularioMedico, dataBrParaIso, UFS } from '../utils/validacao';
 import { mascaraCpf, mascaraTelefone, mascaraCep, mascaraData, mascaraUf, isoParaBr } from '../utils/mascaras';
 import { cores, espacamento } from '../theme';

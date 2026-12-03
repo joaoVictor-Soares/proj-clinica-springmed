@@ -4,7 +4,7 @@
 import React, { useEffect, useState } from 'react';
 import { View, Text, ScrollView, TouchableOpacity, StyleSheet, Alert, Linking } from 'react-native';
 import { BotaoSecundario } from '../../components/Botoes';
-import { clinicasRepository, especialidadesRepository } from '../../services/mocks/repositories/cadastros';
+import { clinicasRepository, especialidadesRepository } from '../../services/repositories';
 import { obterPosicao, distanciaKm, urlRota } from '../../services/localizacao';
 import { obterUsuario } from '../../services/sessao';
 import { cores, espacamento, raio } from '../../theme';

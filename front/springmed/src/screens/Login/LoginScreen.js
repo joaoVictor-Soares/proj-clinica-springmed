@@ -3,12 +3,12 @@
 import React, { useState } from 'react';
 import { View, Text, TextInput, TouchableOpacity, Image, ScrollView, StyleSheet, ActivityIndicator } from 'react-native';
 import { salvarSessao } from '../../services/sessao';
-import { autenticacaoRepository } from '../../services/mocks/repositories/autenticacao';
+import { autenticacaoRepository } from '../../services/repositories';
 import { entrarNoApp } from '../../services/navegacao';
 import { cores, espacamento, raio } from '../../theme';
 import { fonte } from '../../theme/fontes';
 
-const Logo = require('../../../assets/logo.png');
+const Logo = require('../../../assets/logo-login.png');
 
 export default function LoginScreen({ navigation }) {
   const [email, setEmail] = useState('');
@@ -104,7 +104,7 @@ export default function LoginScreen({ navigation }) {
 const estilos = StyleSheet.create({
   container: { flex: 1, backgroundColor: cores.fundo },
   cabecalho: { backgroundColor: cores.primaria, paddingTop: 52, paddingBottom: espacamento.pequeno, paddingHorizontal: espacamento.grande, alignItems: 'center' },
-  logo: { width: 200, height: 70 },
+  logo: { width: 180, height: 134 },
   corpo: { padding: espacamento.grande, paddingTop: espacamento.grande * 1.5, flexGrow: 1 },
   titulo: { ...fonte({ fontSize: 30 }), color: cores.texto, textAlign: 'center', marginBottom: espacamento.grande * 1.5, lineHeight: 36 },
   rotulo: { ...fonte({ fontSize: 16 }), color: cores.texto, marginBottom: 4 },
